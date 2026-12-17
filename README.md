@@ -36,7 +36,10 @@ Psalm-35-Fashion/
 ```
 
 ## Live Website
-The website is hosted using GitHub Pages.
+
+Visit the live Psalm 35 Fashion website:
+
+https://sheis-honeybrown.github.io/Psalm-35-Fashion/
 
 ## Purpose
 This project demonstrates the use of HTML and CSS to design and publish a simple, responsive business website.
