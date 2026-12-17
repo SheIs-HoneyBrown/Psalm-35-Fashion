@@ -1,40 +1,55 @@
-# UniWeb Website Project
+# Psalm 35 Fashion
 
-## Project Description
+## About the Project
+Psalm 35 Fashion is a fashion business website developed as part of a school assignment. The website provides visitors with information about the fashion brand, its mission, vision, and contact details.
 
-UniWeb is a responsive website developed as part of a web development project. The website provides information through three main pages: Home, About, and Contact.
-
-## Website Pages
-
-- **Home:** Introduces the website and provides an overview.
-- **About:** Provides information about the website.
-- **Contact:** Provides contact information.
+## Website Features
+- Home page introducing Psalm 35 Fashion.
+- About page describing the business, mission, and vision.
+- Contact page displaying the business's contact information.
+- Fashion gallery showcasing clothing images.
+- Custom 404 error page.
+- Responsive design for different screen sizes.
+- Accessible navigation and links.
 
 ## Technologies Used
+- HTML5
+- CSS3
+- Git and GitHub
+- GitHub Pages
 
-- HTML5 – Used to structure the website.
-- CSS3 – Used to style the website and make it responsive.
+## Project Structure
+```text
+Psalm-35-Fashion/
+│
+├── index.html
+├── about.html
+├── contact.html
+├── 404.html
+├── styles.css
+├── README.md
+└── images/
+    ├── fashion1.jpeg
+    ├── fashion2.jpeg
+    ├── fashion3.jpeg
+    └── fashion4.jpeg
+```
 
-## Project Files
+## Live Website
+The website is hosted using GitHub Pages.
 
-- `index.html` – Home page.
-- `about.html` – About page.
-- `contact.html` – Contact page.
-- `404.html` – Custom error page.
-- `styles.css` – Main stylesheet.
+## Purpose
+This project demonstrates the use of HTML and CSS to design and publish a simple, responsive business website.
 
-## Accessibility
+## Author and Contributors
+Winnifred Edzii Davidson Dukuh- 10338591
+Arthur Claude Washington -10338632
+Michael Kekeli womoakor -10338568
+Ewurasi Appiah - 10338558
+Rachel Nana Yaa Adu- 10339746
+Frederick Salakpi- 10338509
+Michael Kekeli-10338568
 
-The website includes:
-- Keyboard navigation.
-- Visible focus indicators.
-- Skip navigation links.
-- Responsive layouts.
-- Reduced-motion support.
-
-## Testing
-
-The website has been checked at different screen sizes and tested for HTML validation and basic accessibility.
 
 ## Author and Contributors
 
