@@ -60,8 +60,3 @@ Ewurasi Appiah - 10338558
 Rachel Nana Yaa Adu- 10339746
 Frederick Salakpi- 10338509
 Michael Kekeli-10338568
-
-
-## Author and Contributors
-
-To be completed by the project group.
