@@ -41,16 +41,16 @@ The website is hosted using GitHub Pages.
 ## Purpose
 This project demonstrates the use of HTML and CSS to design and publish a simple, responsive business website.
 
+## Website Testing Results
+
+### Lighthouse Mobile Audit
 - Performance: 96
 - Accessibility: 100
 - Best Practices: 92
 - SEO: 91
 
-
-
-
-
-
+### HTML Validation
+All HTML pages were checked using the W3C HTML Validator. The validation returned zero errors.
 
 ## Author and Contributors
 Winnifred Edzii Davidson Dukuh- 10338591
