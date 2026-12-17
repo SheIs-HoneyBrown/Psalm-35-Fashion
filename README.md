@@ -41,6 +41,17 @@ The website is hosted using GitHub Pages.
 ## Purpose
 This project demonstrates the use of HTML and CSS to design and publish a simple, responsive business website.
 
+- Performance: 96
+- Accessibility: 100
+- Best Practices: 92
+- SEO: 91
+
+
+
+
+
+
+
 ## Author and Contributors
 Winnifred Edzii Davidson Dukuh- 10338591
 Arthur Claude Washington -10338632
